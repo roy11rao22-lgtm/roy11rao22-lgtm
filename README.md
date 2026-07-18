@@ -1,16 +1,37 @@
-## Hi there 👋
+# 🚀 HyoJun's Digital Universe
 
-<!--
-**roy11rao22-lgtm/roy11rao22-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💫 안녕하세요! 꿈을 설계하는 김효준입니다.
+
+<!-- 2. 입체적인 하이라이트 인용구 박스 -->
+> ### 💡 한 줄 다짐
+> **"창신중학교에서 무한한 가능성을 바탕으로, 하루하루 더 깊고 단단하게 꿈을 키워가는 주니어 개발자 김효준입니다."**
+
+<br/>
+
+---
+
+
+* 🏫 **소속 학교** ── 창신중학교 (지식과 열정을 채워가는 중입니다!)
+* 📬 **소통 창구** ── 내이메일@gmail.com (언제든 환영합니다!)
+* 🚀 **핵심 목표** ── 알고리즘 문제 정복 및 핵심 프로그래밍 기초 마스터하기
+
+---
+
+## 🛠️ 함께 성장하는 협업 도구
+
+
+
+## 📊 실시간 개발자 능력치 대시보드
+
+
+<br/>
+
+---
+### 💖 마무리 인사
+* **정성을 가득 담아 끊임없이 배우고 성장하는 멋진 개발자가 되겠습니다.**
+* **저의 소중한 공간에 방문해 주시고 끝까지 읽어주셔서 진심으로 감사합니다!**
+---
+
